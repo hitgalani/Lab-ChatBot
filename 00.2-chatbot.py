@@ -2,7 +2,7 @@ print("Welcome to Food Suggestion ChatBot!")
 
 while True:
 
-    user = input("What food do you like? ").strip().lower()
+    user = input("What food do you like? ").strip().casefold()
 
     if user == "pizza":
         print("Bot: Great! Try Cheese Pizza.")
@@ -35,6 +35,7 @@ while True:
     elif user in ["bye", "exit", "quit"]:
         print("Bot: Thank you for visiting our Food Suggestion Chatbot!")
         print("Bot: Have a delicious day! Goodbye!")
+        break
 
     else:
         print("Bot: Sorry! Food not available.")

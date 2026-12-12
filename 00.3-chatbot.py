@@ -20,11 +20,19 @@ while True:
 
         name = input("Enter customer name: ").strip()
 
-        if name.lower() == "next":
+        if not name or name.casefold() == "next":
             print("Bot: Please enter a customer name!")
             continue
 
-        amount = int(input("Enter shopping amount: "))
+        amount_text = input("Enter shopping amount: ").strip()
+        try:
+            amount = int(amount_text)
+        except ValueError:
+            print("Bot: Please enter a whole-number amount.")
+            continue
+        if amount < 0:
+            print("Bot: Shopping amount cannot be negative.")
+            continue
 
         customers.append([name, amount])
 
