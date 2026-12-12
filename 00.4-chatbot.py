@@ -2,12 +2,24 @@
 print("Health Check System")
 
 # Patient details
-name = input("Enter your name: ")
+name = input("Enter your name: ").strip()
+if not name:
+    print("Please enter a name.")
+    raise SystemExit(1)
 
 # Symptoms
-fever = input("Do you have fever? (yes/no): ")
-cough = input("Do you have cough? (yes/no): ")
-headache = input("Do you have headache? (yes/no): ")
+answers = {}
+for symptom in ("fever", "cough", "headache"):
+    while True:
+        answer = input(f"Do you have {symptom}? (yes/no): ").strip().casefold()
+        if answer in {"yes", "no"}:
+            answers[symptom] = answer
+            break
+        print("Please answer yes or no.")
+
+fever = answers["fever"]
+cough = answers["cough"]
+headache = answers["headache"]
 
 # Patient report
 print("\nHealth Report")

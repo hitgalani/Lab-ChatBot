@@ -1,0 +1,1 @@
+# All lessons use the Python standard library; no third-party packages required.
