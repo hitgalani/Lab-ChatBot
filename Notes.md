@@ -1,3 +1,35 @@
+# Different Types of Libraries Used to Create Different Chatbots – Complete Guide with Code
+
+You can create many different types of chatbots using Python. Different libraries are used depending on what kind of chatbot you want to build.
+
+I'll explain the libraries, their uses, installation commands, and example chatbot code.
+
+## Table of contents
+
+- [Project structure](#project-structure)
+- [1. Different Python chatbot libraries](#1-different-python-chatbot-libraries)
+- [2. Installation commands for all libraries](#2-installation-commands-for-all-libraries)
+- [3. Different chatbot types with code](#3-different-chatbot-types-with-code)
+  - [A. Rule-based chatbot using Python](#a-rule-based-chatbot-using-python)
+  - [B. NLP chatbot using NLTK](#b-nlp-chatbot-using-nltk)
+  - [C. Machine learning chatbot using Scikit-learn](#c-machine-learning-chatbot-using-scikit-learn)
+  - [D. Deep learning chatbot using PyTorch](#d-deep-learning-chatbot-using-pytorch)
+  - [E. AI chatbot using Hugging Face Transformers](#e-ai-chatbot-using-hugging-face-transformers)
+  - [F. Chatbot using LangChain and OpenAI](#f-chatbot-using-langchain-and-openai)
+  - [G. Local AI chatbot using Ollama](#g-local-ai-chatbot-using-ollama)
+- [4. Different chatbot interfaces](#4-different-chatbot-interfaces)
+  - [1. Streamlit](#1-streamlit)
+  - [2. Gradio](#2-gradio)
+  - [3. Flask](#3-flask)
+  - [4. FastAPI](#4-fastapi)
+- [5. Complete Streamlit AI chatbot example](#5-complete-streamlit-ai-chatbot-example)
+- [6. Chatbot development architecture](#6-chatbot-development-architecture)
+- [7. Which libraries should you learn?](#7-which-libraries-should-you-learn)
+- [8. Let's choose the chatbot you want to build](#8-lets-choose-the-chatbot-you-want-to-build)
+
+## Project structure
+
+```text
 my-python-chatbot/
 ├── venv/                   # Virtual environment (stores pip installed libraries)
 ├── data/                   # Training data, FAQs, or knowledge base files
@@ -11,46 +43,36 @@ my-python-chatbot/
 ├── main.py                 # Entry point to start and run the chatbot
 ├── README.md               # Instructions on how to set up and run the project
 └── requirements.txt        # List of pip libraries (e.g., openai, nltk, flask)
+```
 
-
-----------------------------------------------------------me ----------------------------------------------------------
-defranbt defrant llibreres useingb creatinjg defrant defrarnt chatbot give this all librers and chatbot code wit expnason
-----------------------------------------------------------chat tall----------------------------------------------------------
-
-Different Types of Libraries Used to Create Different Chatbots – Complete Guide with Code
-
-You can create many different types of chatbots using Python. Different libraries are used depending on what kind of chatbot you want to build.
-
-I'll explain the libraries, their uses, installation commands, and example chatbot code.
-
-1. Different Python chatbot libraries
+## 1. Different Python chatbot libraries
 
 Here are some popular libraries for creating chatbots.
 
-Library | Purpose | Difficulty
-NLTK | Text processing and rule-based chatbots | Beginner
-spaCy | Natural language processing (NLP) | Intermediate
-Transformers | AI chatbots using LLMs | Advanced
-PyTorch | Deep learning chatbot models | Advanced
-TensorFlow / Keras | Neural network chatbots | Advanced
-LangChain | Chatbots using LLMs and documents | Intermediate
-LlamaIndex | Chatbots that answer from documents | Intermediate
-Rasa | Custom conversational AI assistants | Advanced
-ChatterBot | Simple conversational chatbots | Beginner
-Scikit-learn | Machine learning-based chatbots | Intermediate
-Flask | Creating chatbot web applications | Beginner
-FastAPI | Creating chatbot APIs | Intermediate
-Streamlit | Creating chatbot interfaces | Beginner
-Gradio | Creating AI chatbot interfaces | Beginner
-Ollama | Running local AI models | Intermediate
-OpenAI SDK | Building GPT-powered chatbots | Beginner–Intermediate
+| Library | Purpose | Difficulty |
+| --- | --- | --- |
+| NLTK | Text processing and rule-based chatbots | Beginner |
+| spaCy | Natural language processing (NLP) | Intermediate |
+| Transformers | AI chatbots using LLMs | Advanced |
+| PyTorch | Deep learning chatbot models | Advanced |
+| TensorFlow / Keras | Neural network chatbots | Advanced |
+| LangChain | Chatbots using LLMs and documents | Intermediate |
+| LlamaIndex | Chatbots that answer from documents | Intermediate |
+| Rasa | Custom conversational AI assistants | Advanced |
+| ChatterBot | Simple conversational chatbots | Beginner |
+| Scikit-learn | Machine learning-based chatbots | Intermediate |
+| Flask | Creating chatbot web applications | Beginner |
+| FastAPI | Creating chatbot APIs | Intermediate |
+| Streamlit | Creating chatbot interfaces | Beginner |
+| Gradio | Creating AI chatbot demos | Beginner |
+| Ollama | Running local AI models | Intermediate |
+| OpenAI SDK | Building GPT-powered chatbots | Beginner–Intermediate |
 
-2. Installation commands for all libraries
+## 2. Installation commands for all libraries
 
 You can install the libraries using pip.
 
-bash
-
+```powershell
 pip install nltk
 pip install spacy
 pip install transformers
@@ -68,19 +90,19 @@ pip install streamlit
 pip install gradio
 pip install ollama
 pip install openai
+```
 
 You don't need all these libraries for every chatbot. Choose libraries according to your project.
 
-3. Different chatbot types with code
+## 3. Different chatbot types with code
 
-A. Rule-based chatbot using Python
+### A. Rule-based chatbot using Python
 
 Library: No external library required.
 
 This chatbot responds according to predefined conditions.
 
-python
-
+```python
 def chatbot():
     print("Bot: Hello! Welcome.")
 
@@ -101,6 +123,7 @@ def chatbot():
             print("Bot: Sorry, I don't understand.")
 
 chatbot()
+```
 
 Explanation:
 
@@ -109,12 +132,11 @@ Explanation:
 - print() displays the response.
 - break stops the chatbot.
 
-B. NLP chatbot using NLTK
+### B. NLP chatbot using NLTK
 
 Library: NLTK
 
-python
-
+```python
 import nltk
 from nltk.chat.util import Chat, reflections
 
@@ -140,6 +162,7 @@ pairs = [
 bot = Chat(pairs, reflections)
 
 bot.converse()
+```
 
 Explanation:
 
@@ -148,12 +171,11 @@ Explanation:
 - reflections transforms certain words in conversations.
 - converse() starts the conversation.
 
-C. Machine learning chatbot using Scikit-learn
+### C. Machine learning chatbot using Scikit-learn
 
 Library: Scikit-learn
 
-python
-
+```python
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 
@@ -191,6 +213,7 @@ while True:
     response = model.predict(user_vector)
 
     print("Bot:", response[0])
+```
 
 Explanation:
 
@@ -201,14 +224,13 @@ Explanation:
 
 This is a simple demonstration, not a full conversational AI model.
 
-D. Deep learning chatbot using PyTorch
+### D. Deep learning chatbot using PyTorch
 
 Library: PyTorch
 
 A neural network can learn patterns from conversational training data.
 
-python
-
+```python
 import torch
 import torch.nn as nn
 
@@ -234,6 +256,7 @@ model = ChatbotModel(
 )
 
 print(model)
+```
 
 Explanation:
 
@@ -244,16 +267,15 @@ Explanation:
 
 This creates the model architecture; it still needs training data and a training loop to become a chatbot.
 
-E. AI chatbot using Hugging Face Transformers
+### E. AI chatbot using Hugging Face Transformers
 
 Library: Transformers
 
-bash
-
+```powershell
 pip install transformers torch
+```
 
-python
-
+```python
 from transformers import pipeline
 
 chatbot = pipeline(
@@ -275,6 +297,7 @@ while True:
     )
 
     print("Bot:", result[0]["generated_text"])
+```
 
 Explanation:
 
@@ -284,16 +307,15 @@ Explanation:
 
 Note: GPT-2 text generation is not a dedicated conversational chatbot.
 
-F. Chatbot using LangChain and OpenAI
+### F. Chatbot using LangChain and OpenAI
 
 Libraries: LangChain and OpenAI
 
-bash
-
+```powershell
 pip install langchain langchain-openai
+```
 
-python
-
+```python
 from langchain_openai import ChatOpenAI
 
 from langchain_core.messages import HumanMessage
@@ -319,6 +341,7 @@ while True:
     ])
 
     print("Bot:", response.content)
+```
 
 Explanation:
 
@@ -329,26 +352,23 @@ Explanation:
 
 Keep your API key secret and use an environment variable rather than hardcoding it.
 
-G. Local AI chatbot using Ollama
+### G. Local AI chatbot using Ollama
 
 Library: Ollama
 
 First install Ollama and download a model, for example:
 
-bash
-
+```powershell
 ollama pull llama3.2
+```
 
 Install the Python library:
 
-bash
-
+```powershell
 pip install ollama
+```
 
-Python code:
-
-python
-
+```python
 import ollama
 
 while True:
@@ -369,6 +389,7 @@ while True:
     )
 
     print("Bot:", response["message"]["content"])
+```
 
 Explanation:
 
@@ -376,65 +397,39 @@ Explanation:
 - ollama.chat() sends messages to the local model.
 - The model generates a response without requiring an OpenAI API key.
 
-4. Different chatbot interfaces
+## 4. Different chatbot interfaces
 
 You can create a graphical interface for your chatbot using these libraries.
 
-Input widgets - Streamlit Docs
-
-1. Streamlit
+### 1. Streamlit
 
 Best for quickly creating Python chatbot web applications.
 
-bash
-
-pip install streamlit
-
-Consuming Text Generation Inference · Hugging Face
-
-2. Gradio
+### 2. Gradio
 
 Best for creating AI chatbot demos.
 
-bash
-
-pip install gradio
-
-Flask Chatbot With Extra Features | by J.P. Soares | Medium
-
-3. Flask
+### 3. Flask
 
 Best for custom web chatbot applications.
 
-bash
+### 4. FastAPI
 
-pip install flask
+Best for creating chatbot APIs.
 
-Medium
-
-4. FastAPI
-
-Best for creating backend APIs for chatbots.
-
-bash
-
-pip install fastapi uvicorn
-
-5. Complete Streamlit AI chatbot example
+## 5. Complete Streamlit AI chatbot example
 
 This combines an AI model with a web-based chatbot interface.
 
 Install:
 
-bash
-
+```powershell
 pip install streamlit langchain-openai
+```
 
 Create a file called app.py.
 
-python
-
-
+```python
 import streamlit as st
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, AIMessage
@@ -487,18 +482,19 @@ if user_input:
 
     with st.chat_message("assistant"):
         st.write(answer)
-
+```
 
 Run the chatbot:
 
-bash
-
+```powershell
 streamlit run app.py
+```
 
-6. Chatbot development architecture
+## 6. Chatbot development architecture
 
 This diagram shows how different libraries work together.
 
+```text
 User Interface
 
 Streamlit / Gradio / Flask
@@ -518,81 +514,58 @@ OpenAI / Ollama / Hugging Face / PyTorch
 Memory and Database
 
 SQLite / PostgreSQL / ChromaDB / FAISS
+```
 
-7. Which libraries should you learn?
+## 7. Which libraries should you learn?
 
-Your goal | Recommended libraries
-Basic chatbot | Python
-Rule-based chatbot | Python, NLTK
-NLP chatbot | NLTK, spaCy
-Machine learning chatbot | Scikit-learn
-Deep learning chatbot | PyTorch, TensorFlow
-GPT-like chatbot | Transformers
-ChatGPT-style application | OpenAI SDK, LangChain
-PDF question-answering bot | LangChain, LlamaIndex
-Local AI chatbot | Ollama
-Web chatbot | Flask, FastAPI
-AI chatbot website | Streamlit, Gradio
-Enterprise chatbot | Rasa, FastAPI, PostgreSQL
+| Your goal | Recommended libraries |
+| --- | --- |
+| Basic chatbot | Python |
+| Rule-based chatbot | Python, NLTK |
+| NLP chatbot | NLTK, spaCy |
+| Machine learning chatbot | Scikit-learn |
+| Deep learning chatbot | PyTorch, TensorFlow |
+| GPT-like chatbot | Transformers |
+| ChatGPT-style application | OpenAI SDK, LangChain |
+| PDF question-answering bot | LangChain, LlamaIndex |
+| Local AI chatbot | Ollama |
+| Web chatbot | Flask, FastAPI |
+| AI chatbot website | Streamlit, Gradio |
+| Enterprise chatbot | Rasa, FastAPI, PostgreSQL |
 
-8. Let's choose the chatbot you want to build
-
-I can provide a complete project with folder structure, installation, every Python file, working code, and explanations.
+## 8. Let's choose the chatbot you want to build
 
 1. Which chatbot do you want to create?
 
-ChatGPT-like AI chatbot ChatGPT-like AI chatbot
-
-Rule-based chatbot
-
-NLP chatbot
-
-Machine learning chatbot
-
-Deep learning chatbot
-
-PDF/document AI chatbot
-
-Voice chatbot
-
-Customer support chatbot
-
-WhatsApp chatbot
+- ChatGPT-like AI chatbot
+- Rule-based chatbot
+- NLP chatbot
+- Machine learning chatbot
+- Deep learning chatbot
+- PDF/document AI chatbot
+- Voice chatbot
+- Customer support chatbot
+- WhatsApp chatbot
 
 2. Where should the chatbot run?
 
-Web application Web application
+- Web application
+- Desktop application
+- Mobile application
+- Command-line terminal
+- WhatsApp
 
-Desktop application
+3. What is your programming level?
 
-Mobile application
-
-Command-line terminal
-
-WhatsApp
-
-3. Your programming level
-
-Beginner Beginner
-
-Intermediate
-
-Advanced
+- Beginner
+- Intermediate
+- Advanced
 
 4. Additional features
 
-Select any features you want.
-
-[x]Chat history
-
-[x]PDF question answering
-
-[ ]Voice input and output
-
-[ ]Database integration
-
-[ ]User login
-
-[ ]Multiple languages
-
- Create my complete chatbot project
+- [x] Chat history
+- [x] PDF question answering
+- [ ] Voice input and output
+- [ ] Database integration
+- [ ] User login
+- [ ] Multiple languages

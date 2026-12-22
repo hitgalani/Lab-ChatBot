@@ -4,8 +4,8 @@ print("Bot: Hello! How can I help you?")
 age = input("User: ")
 print("Bot: I am fine. Thank you!")
 
-bod = input("User: ")
+birthplace = input("User: ")
 print("Bot: Nice to talk with you!")
 
-user = input("User: ")
+final_answer = input("User: ")
 print("Bot: Goodbye!")

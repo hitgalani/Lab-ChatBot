@@ -1,4 +1,4 @@
-def chatbot():
+def run_rule_based_chatbot():
     print("Bot: Hello! Welcome.")
 
     while True:
@@ -17,4 +17,4 @@ def chatbot():
         else:
             print("Bot: Sorry, I don't understand.")
 
-chatbot()
+run_rule_based_chatbot()

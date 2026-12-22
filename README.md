@@ -1,60 +1,63 @@
-<img src="assets/banner.svg" alt="Lab-ChatBot banner" width="100%">
+# Lab-ChatBot
 
-# Chatbot Lab
+Lab-ChatBot is a collection of beginner and intermediate Python chatbot and applied-AI lessons. The numbered files progress from basic `print`/`input` examples to rule-based, NLP, machine-learning, deep-learning, local-model, and OpenAI examples.
 
-A beginner-friendly repo to learn how to build a chatbot from scratch in Python.
+## Project structure
 
-We start with the basics: `print`, `input`, `if / elif / else`, and loops. Then we move step by step to libraries like NLTK.
+- `01_rule_based.py` through `11_echo_chatbot.py`: introductory chatbot lessons.
+- `12_rule_based_chatbot.py` through `19_streamlit_openai_app.py`: advanced chatbot examples.
+- `20_customer_purchase_prediction.py` through `26_sentiment_classification.py`: applied-AI exercises.
+- `Notes.md`: reference notes.
+- `assets/`: project banner files.
+- `fun/`: additional experimental chatbot files and datasets. This folder is excluded by `.gitignore`.
 
-This repo will be updated for the next 2 months. New lessons will be added regularly.
+The `fun/Bad-ChatBot/` and `fun/Good-ChatBot/` entries reference `mastibot_chatbot.py`, but that module is not present in the repository. Do not expect those files to run until the missing module is provided. No replacement `mastibot_chatbot.py` is included.
 
-## What You Will Learn
+## Installation
 
-- How a chatbot works: input, process, output
-- `print`, `input`, `if / elif / else`
-- `for` loop and `while` loop
-- Functions, lists, and dictionaries
-- Cleaning text (lowercase, removing punctuation)
-- Building a chatbot with NLTK
-- A simple machine learning chatbot (advanced)
-
-## Getting Started
-
-Clone the repo:
+Python 3.11 is recommended.
 
 ```bash
-git clone https://github.com/hitgalani/Lab-ChatBot.git
-cd Lab-ChatBot
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
 ```
 
-## Example: First Chatbot
+On macOS/Linux:
 
-```python
-print("Bot: Hello! Type 'bye' to exit.")
-
-while True:
-    user = input("You: ").lower()
-
-    if user in ("hello", "hi"):
-        print("Bot: Hi there!")
-    elif user == "how are you":
-        print("Bot: I am fine, thanks!")
-    elif user == "bye":
-        print("Bot: Goodbye!")
-        break
-    else:
-        print("Bot: Sorry, I did not understand.")
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
-## Contributing
+Some examples require optional external tools or credentials:
 
-1. Fork the repo
-2. Create a new branch
-3. Add your lesson or chatbot idea
-4. Open a pull request
+- OpenAI examples require `OPENAI_API_KEY` in your environment.
+- The Ollama example requires Ollama and the `llama3.2` model.
+- The Hugging Face example may download model data.
+- NLTK examples may require additional NLTK data.
 
-Beginners are welcome.
+## Run an example
 
-## Support
+From the repository root:
 
-If this repo helps you, please give it a star and share it with friends.
+```bash
+python 01_rule_based.py
+```
+
+Example interaction:
+
+```text
+You: hi
+Bot: Hi there!
+You: bye
+Bot: Goodbye!
+```
+
+Run advanced examples with their file name, for example:
+
+```bash
+python 13_nltk_chatbot.py
+streamlit run 19_streamlit_openai_app.py
+```

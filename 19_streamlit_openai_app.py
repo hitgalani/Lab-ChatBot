@@ -2,9 +2,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, AIMessage
-import os
-
-os.environ["OPENAI_API_KEY"] = "YOUR_API_KEY"
 
 st.title("My AI Chatbot")
 

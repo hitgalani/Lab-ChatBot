@@ -35,6 +35,7 @@ while True:
     elif user in ["bye", "exit", "quit"]:
         print("Bot: Thank you for visiting our Food Suggestion Chatbot!")
         print("Bot: Have a delicious day! Goodbye!")
+        break
 
     else:
         print("Bot: Sorry! Food not available.")

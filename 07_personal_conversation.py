@@ -31,7 +31,7 @@ print(f"Bot: {hobby} sounds very interesting!")
 
 print("Bot: Do you like Python?")
 
-python = input("You: ")
+likes_python = input("You: ")
 print(f"Bot: Great! Python is fun to learn.")
 
 print("Bot: What is your dream?")
